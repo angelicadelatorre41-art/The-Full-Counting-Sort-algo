@@ -1,1 +1,1 @@
-# The-Full-Counting-Sort-algo
+# The-Full-Counting-Sort-algo This function performs a modified counting sort where each string is grouped into buckets according to its integer key. The first half of the strings are replaced with "-", ensuring stability while printing all results in sorted order by their keys.
